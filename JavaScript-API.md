@@ -84,7 +84,7 @@
 ``.audioChanInt(i)`` - int, get/set audio channel in int format - *Error = -1, Stereo = 1, Reverse Stereo = 2, Left = 3, Right = 4, Dolby = 5*
 
 ### Subtitle Functions
-External subtitles are set in [.addPlaylist()](https://github.com/jaruba/wcjs-player/wiki/addPlaylist-Parameters)
+External subtitles are set in [.addPlaylist()](https://github.com/jaruba/powder-remote/wiki/addPlaylist-Parameters)
 
 ``.subTrack(i)`` - get/set the currently playing subtitle (internal video subtitles and external subtitles)
 
