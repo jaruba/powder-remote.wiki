@@ -27,7 +27,7 @@
 
 Example for ``subtitles`` parameter
 
-    player.addPlaylist({
+    powder.addPlaylist({
         url: "http://archive.org/download/CartoonClassics/Krazy_Kat_-_Keeping_Up_With_Krazy.mp4",
         subtitles: {
             "Hungarian": "http://my.subtitle.server/hungarian.srt",
