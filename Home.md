@@ -25,7 +25,7 @@ rid.exe node_modules/powder-remote/node_modules/deasync/build/Release/deasync.no
 
 ***
 
-**In order to rebuild the module for Atom / Electron use:**
+**In order to build the module for Atom / Electron use:**
 
     cd node_modules/powder-remote/node_modules/deasync
     npm install -g node-gyp
