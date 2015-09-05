@@ -2,6 +2,8 @@
 
 ### Player Functions
 
+``.startPlayer(args,cb)`` - "args" is an optional array of [command line arguments](https://github.com/jaruba/PowderPlayer/wiki/Command-Line-Args), the callback function is also optional, but recommended, as it is triggered when the player has finished loading
+
 ``.state()`` - get state in human readable format (can be "idle", "opening", "buffering", "playing", "paused", "stopping", "ended" or "error")
 
 ``.stateInt()`` - get state in int format - *Idle = 0, Opening = 1, Buffering = 2, Playing = 3, Paused = 4, Stopping = 5, Ended = 6, Error = 7*
