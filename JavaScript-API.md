@@ -104,28 +104,36 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/powder-
 
 ``.close()`` - exit Powder Player
 
+### Torrent
+
+``.torrentPause()`` - pauses download for all the files of the current torrent
+
+``.torrentPlay()`` - starts downloading all the files of the current torrent
+
 ### Events
 
-``.events.on("MediaChanged",function)`` - triggers when the playlist item has changed
+``.on("MediaChanged",function)`` - triggers when the playlist item has changed
 
-``.events.on("Opening",function)`` - triggers when the player enters opening state
+``.on("Opening",function)`` - triggers when the player enters opening state
 
-``.events.on("Buffering",function)`` - triggers when the player is in buffering state (returns an integer that represents the buffered percent)
+``.on("Buffering",function)`` - triggers when the player is in buffering state (returns an integer that represents the buffered percent)
 
-``.events.on("Playing",function)`` - triggers when the player enters playing state
+``.on("Playing",function)`` - triggers when the player enters playing state
 
-``.events.on("Paused",function)`` - triggers when the player enters paused state
+``.on("Paused",function)`` - triggers when the player enters paused state
 
-``.events.on("Stopped",function)`` - triggers when the player enters stopped state
+``.on("Stopped",function)`` - triggers when the player enters stopped state
 
-``.events.on("Ended",function)`` - triggers when the player finished playing all playlist items
+``.on("Ended",function)`` - triggers when the player finished playing all playlist items
 
-``.events.on("Error",function)`` - triggers when the player has encountered an error and is unable to continue
+``.on("Error",function)`` - triggers when the player has encountered an error and is unable to continue
 
-``.events.on("State",function)`` - triggers when the event has changed (returns a string, can be "idle", "opening", "buffering", "playing", "paused", "stopping", "ended" or "error")
+``.on("State",function)`` - triggers when the event has changed (returns a string, can be "idle", "opening", "buffering", "playing", "paused", "stopping", "ended" or "error")
 
-``.events.on("StateInt",function)`` - triggers when the event has changed (returns a int, values can be 0 - 7)
+``.on("StateInt",function)`` - triggers when the event has changed (returns a int, values can be 0 - 7)
 
-``.events.on("Time",function)`` - triggers when the player's time changed (returns a int, the current playback position in milliseconds)
+``.on("Time",function)`` - triggers when the player's time changed (returns a int, the current playback position in milliseconds)
 
-``.events.on("Position",function)`` - triggers when the player's position changed (returns a float, the current playback position from 0.0 to 1.0)
+``.on("Position",function)`` - triggers when the player's position changed (returns a float, the current playback position from 0.0 to 1.0)
+
+``.on("TorrentProgress",function)`` - triggers when the download progress of the torrent has changed (returns a int, values can be 0 - 100)
