@@ -1,5 +1,4 @@
 
-**By default, all methods are synchronous and do not require a callback function, if you provide a callback function though, then the method will be handled asynchronously.**
 
 ### Player Functions
 
@@ -51,7 +50,7 @@
 
 ``.itemCount()`` - returns the number of playlist items
 
-``.itemDesc(i)`` - returns the [media object](https://github.com/RSATom/WebChimera.js/wiki/JavaScript-API#vlcmedia)
+``.itemDesc(i,cb)`` - returns the [media object](https://github.com/RSATom/WebChimera.js/wiki/JavaScript-API#vlcmedia) *(this method requires a callback function)*
 
 ``.currentItem(i)`` - get/set the current playlist item
 
@@ -75,7 +74,7 @@
 
 ``.audioTrack(i)`` - gets/sets currently playing audio track by index number, a value of 0 means the audio is/will be disabled
 
-``.audioDesc(i)`` - returns the i-th audio track name. 0 corresponds to disable and 1 to the first audio track
+``.audioDesc(i,cb)`` - returns the i-th audio track name. 0 corresponds to disable and 1 to the first audio track. *(this method requires a callback function)*
 
 ``.audioDelay(i)`` - change audio track delay (in milliseconds, can be positive or negative number)
 
@@ -88,7 +87,7 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/powder-
 
 ``.subTrack(i)`` - get/set the currently playing subtitle (internal video subtitles and external subtitles)
 
-``.subDesc(i)`` - returns an object with information about the subtitle track (includes: language, type, url, ext)
+``.subDesc(i,cb)`` - returns an object with information about the subtitle track (includes: language, type, url, ext) *(this method requires a callback function)*
 
 ``.subDelay(i)`` - change subtitle track delay (in milliseconds, can be positive or negative number)
 
