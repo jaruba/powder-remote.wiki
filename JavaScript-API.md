@@ -111,6 +111,8 @@ External subtitles are set in [.addPlaylist()](https://github.com/jaruba/powder-
 
 ``.torrentPlay()`` - starts downloading all the files of the current torrent
 
+``.mediaFiles()`` - returns the array of media files from the torrent and relevant data for each of them, if this list is not yet available, the method will return `false`
+
 ### Events
 
 ``.on("MediaChanged",function)`` - triggers when the playlist item has changed
