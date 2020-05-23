@@ -1,4 +1,4 @@
-All methods return a promise.
+**All functions return a promise.**
 
 ### Starting the Player
 
