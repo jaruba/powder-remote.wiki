@@ -84,3 +84,8 @@ All methods return a promise.
 ``.on("Ended",function)`` - triggers when the player finished playing all playlist items
 
 ``.on("Error",function)`` - triggers when the player has encountered an error and is unable to continue
+
+
+### Other
+
+``.close()`` - closes the player process
