@@ -2,7 +2,7 @@ All methods return a promise.
 
 ### Starting the Player
 
-``.startPlayer(opts)`` - starts Powder Player, also supports passing options
+``.start_player(opts)`` - starts Powder Player, also supports passing options
 
 **Options**
 
