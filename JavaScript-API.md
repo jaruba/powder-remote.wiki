@@ -12,6 +12,8 @@
 
 ``opts.args`` - optional, set additional [command line arguments](https://github.com/jaruba/PowderPlayer/wiki/Command-Line-Args)
 
+``opts.path`` - optional, set path for Powder Player executable, if not set the module will search for the player in the default locations
+
 
 ### Player Functions
 
